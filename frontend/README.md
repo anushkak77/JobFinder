@@ -2,13 +2,6 @@
 
 A full-stack **Job Portal Application** built using **Spring Boot**, **React.js**, and **MongoDB Atlas**. The platform enables job seekers to search and apply for jobs while allowing recruiters to post and manage job listings.
 
-## 🚀 Live Demo
-
-- 🌐 Frontend: _Add your frontend deployment URL here_
-- 🔗 Backend API: https://jobfinder-i84v.onrender.com
-- 📂 Repository: https://github.com/ha7890846/JobFinder
-
----
 
 ## ✨ Features
 
@@ -107,13 +100,6 @@ MAIL_PASSWORD=your_app_password
 
 ```env
 REACT_APP_API_URL=http://localhost:8080
-```
-
-For production:
-
-```env
-REACT_APP_API_URL=https://jobfinder-i84v.onrender.com
-```
 
 ---
 
@@ -188,29 +174,5 @@ npm start
 - Admin Dashboard
 - Notifications
 
----
 
-## 🤝 Contributing
 
-Contributions are welcome!
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Commit your changes.
-4. Push the branch.
-5. Open a Pull Request.
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
----
-
-## 👨‍💻 Author
-
-**Harsh Agrawal**
-
-- GitHub: https://github.com/ha7890846
-- LinkedIn: https://www.linkedin.com/in/habib2023/
