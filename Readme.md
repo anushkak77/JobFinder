@@ -284,14 +284,7 @@ This project helped me gain practical experience with:
 
 ## 👨‍💻 Author
 
-**Harsh Agrawal**
+**Anushka Kshirsagar**
 
-- GitHub: https://github.com/ha7890846
+- GitHub: https://github.com/anushkak77
 
----
-
-## ⭐ Support
-
-If you found this project useful, consider giving it a ⭐ on GitHub.
-
-It motivates me to continue building and sharing open-source projects.
